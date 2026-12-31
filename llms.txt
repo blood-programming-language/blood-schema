@@ -1,10 +1,11 @@
 # blood-schema
 
-> Blood integer range and byte-length validation primitives. Independent community local candidate, not released.
+> Blood integer range and byte-length validation primitives. Independent experimental community project.
 
 ## Reference
 - [README](README.md)
 - [Implementation](lib.blood)
+- [Manifest](package.blood)
 - [Agent skill](skills/blood-schema/SKILL.md)
 - [Security](SECURITY.md)
 
