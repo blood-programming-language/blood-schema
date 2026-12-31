@@ -1,0 +1,12 @@
+# blood-schema
+
+> Blood integer range and byte-length validation primitives. Independent community local candidate, not released.
+
+## Reference
+- [README](README.md)
+- [Implementation](lib.blood)
+- [Agent skill](skills/blood-schema/SKILL.md)
+- [Security](SECURITY.md)
+
+## Scope
+Not a full JSON Schema or OpenAPI implementation.

@@ -1,0 +1,30 @@
+# blood-schema technical context
+
+Blood integer range and byte-length validation primitives
+
+Status: local candidate.
+Verification: blood check && blood test && blood lint
+
+Scope: Not a full JSON Schema or OpenAPI implementation.
+
+namespace blood_schema
+
+/// Validate UTF-8 byte-length bounds, not Unicode code-point length.
+pub fn valid_text(value: str, min_bytes: u64, max_bytes: u64) -> bool {
+    min_bytes <= max_bytes && value.len() >= min_bytes && value.len() <= max_bytes
+}
+
+pub fn valid_integer(value: i64, lower: i64, upper: i64) -> bool {
+    lower <= upper && value >= lower && value <= upper
+}
+
+test "byte length boundaries" {
+    assert valid_text("Ada", 1, 3)
+    assert !valid_text("", 1, 3)
+    assert !valid_text("Ada", 4, 2)
+}
+test "integer bounds" {
+    assert valid_integer(65535, 1, 65535)
+    assert !valid_integer(65536, 1, 65535)
+    assert !valid_integer(1, 3, 2)
+}
