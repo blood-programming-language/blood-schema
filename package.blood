@@ -1,4 +1,7 @@
 Package {
     name: "blood_schema"
-    version: "0.2.0"
+    version: "0.2.1"
+    entry: "blood_schema.main"
+    caps: []
+    toolchain: "0.0.28"
 }
